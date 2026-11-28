@@ -48,7 +48,7 @@ function App() {
             <MemoryGallery />
           </main>
 
-          <MusicPlayer />
+          <MusicPlayer shouldPlay={isOpened} />
 
           <footer className="relative z-10 text-center py-6 text-sm text-white/50">
             Made with ❤️ for someone a little special
