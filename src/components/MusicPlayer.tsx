@@ -34,7 +34,7 @@ const MusicPlayer = () => {
         loop
         autoPlay
         preload="auto"
-        src="/src/public/musics/All I Want For Christmas Is You.mp3"
+        src="/musics/All I Want For Christmas Is You.mp3"
       />
     </div>
   );

@@ -3,22 +3,22 @@ import { useEffect, useState } from "react"
 const images = [
   {
     id: 1,
-    url: '/src/public/images/thanh-huyen-1.jpg',
+    url: '/images/thanh-huyen-1.jpg',
     caption: '',
   },
   {
     id: 2,
-    url: '/src/public/images/thanh-huyen-2.jpg',
+    url: '/images/thanh-huyen-2.jpg',
     caption: '',
   },
   {
     id: 3,
-    url: '/src/public/images/thanh-huyen-3.jpeg',
+    url: '/images/thanh-huyen-3.jpeg',
     caption: '',
   },
   {
     id: 4,
-    url: '/src/public/images/thanh-huyen-4.jpeg',
+    url: '/images/thanh-huyen-4.jpeg',
     caption: '',
   },
 ]
